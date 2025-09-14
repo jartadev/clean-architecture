@@ -1,0 +1,15 @@
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\VeterinaryClinic.Application.csproj.AssemblyReference.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\VeterinaryClinic.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\VeterinaryClinic.Application.AssemblyInfoInputs.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\VeterinaryClinic.Application.AssemblyInfo.cs
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\VeterinaryClinic.Application.csproj.CoreCompileInputs.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\bin\Debug\net9.0\VeterinaryClinic.Application.deps.json
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\bin\Debug\net9.0\VeterinaryClinic.Application.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\bin\Debug\net9.0\VeterinaryClinic.Application.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\bin\Debug\net9.0\VeterinaryClinic.Domain.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\bin\Debug\net9.0\VeterinaryClinic.Domain.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\Veterina.7B0741F5.Up2Date
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\VeterinaryClinic.Application.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\refint\VeterinaryClinic.Application.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\VeterinaryClinic.Application.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Application\obj\Debug\net9.0\ref\VeterinaryClinic.Application.dll

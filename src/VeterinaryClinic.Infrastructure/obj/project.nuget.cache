@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "mtZqhs2T/Hs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\javier.hurtado\\source\\sandbox\\clean-architecture\\src\\VeterinaryClinic.Infrastructure\\VeterinaryClinic.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\javier.hurtado\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

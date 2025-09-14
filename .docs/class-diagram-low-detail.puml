@@ -1,0 +1,111 @@
+@startuml class-diagram-low-detail
+
+skinparam class {
+    BackgroundColor<<Entity>> #E8F4FD
+    BackgroundColor<<Repository>> #FFF5E6
+    BackgroundColor<<UseCase>> #F8E8FF
+    BackgroundColor<<Controller>> #E8F8F0
+    BackgroundColor<<DTO>> #FFE8E8
+    BackgroundColor<<Service>> #FFF0F5
+    BackgroundColor<<interface>> #fff9e6ff
+}
+
+' ==== DOMAIN LAYER ====
+package "VeterinaryClinic.Domain" {
+    class Pet <<Entity>> {
+    }
+    
+    class Owner <<Entity>> {
+    }
+    
+    class Appointment <<Entity>> {
+    }
+    
+    enum Species {
+    }
+    
+    enum AppointmentStatus {
+    }
+}
+
+' ==== APPLICATION LAYER ====
+package "VeterinaryClinic.Application" {
+    interface IPetRepository <<interface>> {
+    }
+    
+    interface IOwnerRepository <<interface>> {
+    }
+    
+    interface IAppointmentRepository <<interface>> {
+    }
+    
+    class RegisterPetUseCase <<UseCase>> {
+    }
+    
+    class RegisterPetWithValidationsUseCase <<UseCase>> {
+    }
+    
+    class ScheduleAppointmentUseCase <<UseCase>> {
+    }
+    
+    class RegisterPetRequest <<DTO>> {
+    }
+    
+    class ScheduleAppointmentRequest <<DTO>> {
+    }
+}
+
+' ==== INFRASTRUCTURE LAYER ====
+package "VeterinaryClinic.Infrastructure" {
+    class InMemoryPetRepository <<Repository>> {
+    }
+    
+    class InMemoryOwnerRepository <<Repository>> {
+    }
+    
+    class InMemoryAppointmentRepository <<Repository>> {
+    }
+}
+
+' ==== PRESENTATION LAYER ====
+package "VeterinaryClinic.WebAPI" {
+    class PetsController <<Controller>> {
+    }
+    
+    class AppointmentsController <<Controller>> {
+    }
+}
+
+' ==== RELATIONSHIPS ====
+
+' Domain relationships
+Owner o--> Pet
+Pet o--> Appointment
+Species --> Pet
+AppointmentStatus --> Appointment
+
+' Application layer dependencies (interfaces point up)
+IPetRepository .u.> Pet : gestiona
+IOwnerRepository .u.> Owner : gestiona  
+IAppointmentRepository .u.> Appointment : gestiona
+
+RegisterPetUseCase -u--> IPetRepository : usa
+RegisterPetUseCase -u--> IOwnerRepository : usa
+RegisterPetWithValidationsUseCase .u..|> RegisterPetUseCase : extiende
+ScheduleAppointmentUseCase -u--> IAppointmentRepository : usa
+ScheduleAppointmentUseCase -u--> IPetRepository : usa
+
+RegisterPetUseCase ..> RegisterPetRequest : recibe
+ScheduleAppointmentUseCase ..> ScheduleAppointmentRequest : recibe
+
+' Infrastructure implementations (point up to interfaces)
+InMemoryPetRepository .u..|> IPetRepository : implementa
+InMemoryOwnerRepository .u..|> IOwnerRepository : implementa
+InMemoryAppointmentRepository .u..|> IAppointmentRepository : implementa
+
+' Presentation layer dependencies (point up to use cases)
+PetsController -u-> RegisterPetUseCase : usa
+PetsController -u-> RegisterPetWithValidationsUseCase : usa
+AppointmentsController -u--> ScheduleAppointmentUseCase : usa
+
+@enduml

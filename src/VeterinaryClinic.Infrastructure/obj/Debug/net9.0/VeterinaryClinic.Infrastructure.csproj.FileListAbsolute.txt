@@ -1,0 +1,17 @@
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\VeterinaryClinic.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\VeterinaryClinic.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\VeterinaryClinic.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\VeterinaryClinic.Infrastructure.AssemblyInfo.cs
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\VeterinaryClinic.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\bin\Debug\net9.0\VeterinaryClinic.Infrastructure.deps.json
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\bin\Debug\net9.0\VeterinaryClinic.Infrastructure.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\bin\Debug\net9.0\VeterinaryClinic.Infrastructure.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\bin\Debug\net9.0\VeterinaryClinic.Application.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\bin\Debug\net9.0\VeterinaryClinic.Domain.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\bin\Debug\net9.0\VeterinaryClinic.Application.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\bin\Debug\net9.0\VeterinaryClinic.Domain.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\Veterina.F3B759C7.Up2Date
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\VeterinaryClinic.Infrastructure.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\refint\VeterinaryClinic.Infrastructure.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\VeterinaryClinic.Infrastructure.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Infrastructure\obj\Debug\net9.0\ref\VeterinaryClinic.Infrastructure.dll

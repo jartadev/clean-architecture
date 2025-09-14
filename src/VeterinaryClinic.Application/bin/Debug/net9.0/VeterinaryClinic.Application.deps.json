@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "VeterinaryClinic.Application/1.0.0": {
+        "dependencies": {
+          "VeterinaryClinic.Domain": "1.0.0"
+        },
+        "runtime": {
+          "VeterinaryClinic.Application.dll": {}
+        }
+      },
+      "VeterinaryClinic.Domain/1.0.0": {
+        "runtime": {
+          "VeterinaryClinic.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VeterinaryClinic.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VeterinaryClinic.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

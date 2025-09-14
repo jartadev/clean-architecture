@@ -1,0 +1,11 @@
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\bin\Debug\net9.0\VeterinaryClinic.Domain.deps.json
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\bin\Debug\net9.0\VeterinaryClinic.Domain.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\bin\Debug\net9.0\VeterinaryClinic.Domain.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\VeterinaryClinic.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\VeterinaryClinic.Domain.AssemblyInfoInputs.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\VeterinaryClinic.Domain.AssemblyInfo.cs
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\VeterinaryClinic.Domain.csproj.CoreCompileInputs.cache
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\VeterinaryClinic.Domain.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\refint\VeterinaryClinic.Domain.dll
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\VeterinaryClinic.Domain.pdb
+C:\Users\javier.hurtado\source\sandbox\clean-architecture\src\VeterinaryClinic.Domain\obj\Debug\net9.0\ref\VeterinaryClinic.Domain.dll
